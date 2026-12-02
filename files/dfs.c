@@ -1,5 +1,5 @@
 #include <stdio.h>
-#define MAX 5
+#define MAX 4
 
 //Adjacency matrix to represent graph : 0 means disconnected, 1 means connected 
 //eg graph : we have 4 nodes

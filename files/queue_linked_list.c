@@ -45,7 +45,7 @@ void pop(){
     Node* del = front;
     if(front==NULL){
         printf("Queue is empty");
-        return NULL;
+        return;
     }
     front=front->next;
     //it means only one node exsist

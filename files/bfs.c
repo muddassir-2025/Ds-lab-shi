@@ -1,5 +1,5 @@
 #include<stdio.h>
-#define MAX 5
+#define MAX 4
 
 int a[MAX][MAX]={
     {0,1,0,1}, // 0 → 1, 3

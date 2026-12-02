@@ -6,7 +6,7 @@ int main(){
     char arr[MAX]={'(','{','[',']','}',')','\0'};
     int stack[MAX],top=-1;
     //still we dont reach end push
-    for(int i=0;arr[i]!='0';i++){
+    for(int i=0;arr[i]!='\0';i++){
         //open
         if(arr[i]=='(' || arr[i]=='{' || arr[i]=='[') stack[++top]=arr[i];
         //close

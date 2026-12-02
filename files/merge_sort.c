@@ -4,16 +4,19 @@ void merge(int a[],int l, int r,int m){
     int i=l,j=m+1,k=0;
     int temp[100];
 
-    while(a[i]<a[j]) temp[k++]=a[i++];
-    while(a[j]<a[r]) temp[k++]=a[j++];
+    //compare elements of both halves until one half is exhausted
+    while(i<=m && j<=r){
+        if(a[i]<=a[j]) temp[k++]=a[i++];
+        else temp[k++]=a[j++];
+    }
 
     //left over elements
     while(i<=m) temp[k++]=a[i++];
     while(j<=r) temp[k++]=a[j++];
 
     //copy temp back to a [for inplace sorting]
-    for(int i=l,k=0;i<=r;i++){
-        a[i]=temp[k++];
+    for(int x=l,y=0;x<=r;x++){
+        a[x]=temp[y++];
     }
 
 }

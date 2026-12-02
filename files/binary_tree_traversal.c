@@ -30,20 +30,22 @@ Node* insert(Node* root,int val){
 
 //Traversals
 
+//inorder : left -> root -> right
 void inorder(Node* root){
     //stop when reached trees leaft node - no print [no recuursion] - no segmentaion fault(accessing invalid memory i.e NULL)
     if(root == NULL) return;
 
-    printf("%d ",root->data);
     inorder(root->left);
+    printf("%d ",root->data);
     inorder(root->right);
 }
 
+//preorder : root -> left -> right
 void preorder(Node* root){
     if(root == NULL) return;
 
-    preorder(root->left);
     printf("%d ",root->data);
+    preorder(root->left);
     preorder(root->right);
 }
 
@@ -64,13 +66,15 @@ int main(){
     }
     //Traversals
 
-    //printf("inorder: ")
+    printf("inorder: ");
     inorder(root);
-   // printf("\n");
-   // printf("preorder: ")
+    printf("\n");
+
+    printf("preorder: ");
     preorder(root);
-   // printf("\n");
-   // printf("postorder: ")
+    printf("\n");
+
+    printf("postorder: ");
     postorder(root);
-   // printf("\n");
+    printf("\n");
 }
